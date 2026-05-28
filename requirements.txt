@@ -1,0 +1,6 @@
+opencv-python
+face-recognition
+spotipy
+pillow
+numpy
+python-dotenv
